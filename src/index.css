@@ -1,0 +1,76 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-orange-550: #ff5406;
+  --color-orange-50: #fff0e9;
+}
+
+:root {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: theme('colors.gray-900');
+  background-color: theme('colors.orange-100');
+  --accent-color: theme('colors.orange-100');
+  --primary-color: #ff5406;
+  --text-primary: theme('colors.gray-900');
+  --shade-gray: theme('colors.gray-100');
+  --border-gray: theme('colors.gray-300');
+  --hover-primary-color: theme('colors.orange-100');
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+}
+
+/* @media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+} */
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none; /* Firefox */
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none; /* Safari and Chrome */
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active,
+textarea:-webkit-autofill,
+textarea:-webkit-autofill:hover,
+textarea:-webkit-autofill:focus,
+select:-webkit-autofill,
+select:-webkit-autofill:hover,
+select:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 30px white inset !important;
+  caret-color: theme('colors.gray-900') !important;
+}
+
+input:-webkit-autofill {
+  -webkit-text-fill-color: theme('colors.gray-900') !important;
+}
+
+input[type='password']::-ms-reveal,
+input[type='password']::-ms-clear {
+  display: none !important;
+}

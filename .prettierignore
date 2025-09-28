@@ -1,0 +1,32 @@
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Compiled source code
+dist/
+build/
+
+# Coverage data
+coverage
+
+# env's
+.env
+.env.local
+
+# minified files
+*.min.js
+*.min.css
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+package-lock.json
+yarn.lock
+
+.github/
+action.yaml
